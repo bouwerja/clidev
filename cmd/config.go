@@ -29,7 +29,7 @@ func GetConfig() (map[string]any, error) {
 
 		m, ok := configData.(map[string]any)
 		if !ok {
-			log.Fatal("Failed to convert config to map")
+			log.Fatal("Failed to convert config to maps")
 		}
 
 		configMap = m
